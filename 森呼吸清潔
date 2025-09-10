@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#00A86B" />
+  <title>森呼吸清潔｜台中居家與商業清潔、裝潢後細清</title>
+  <meta name="description" content="森呼吸清潔（台中）— 居家/辦公室定期清潔、裝潢後細清、沙發床墊地毯深層洗、廚房油垢與浴廁除垢。安全環保用品、準時到場、完工照片回傳。08:00–20:00｜04-22250826" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta property="og:title" content="森呼吸清潔｜台中專業清潔" />
+  <meta property="og:description" content="回家就能深呼吸。台中居家/辦公室清潔、裝潢後細清、深層清洗。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+  <link rel="canonical" href="/" />
+  <style>
+    :root{
+      --green:#00A86B;   /* 翠綠（主色） */
+      --green-2:#067A56; /* 深翠綠（hover/重點） */
+      --sage:#6B8F7E;    /* 莫蘭迪綠（輔色背景） */
+      --beige:#F6F3EA;   /* 米白底 */
+      --ink:#1D2A2E;     /* 墨色文字 */
+      --muted:#607172;   /* 次要字色 */
+      --white:#FFFFFF;
+      --radius:18px;
+      --shadow:0 10px 30px rgba(0,0,0,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;color:var(--ink);background:var(--beige)}
+    a{color:var(--green);text-decoration:none}
+    .container{max-width:1120px;margin:auto;padding:0 20px}
+
+    /* Header */
+    header{position:sticky;top:0;z-index:50;background:rgba(246,243,234,.88);backdrop-filter:saturate(140%) blur(6px);border-bottom:1px solid #e8e3d6}
+    .topbar{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{inline-size:42px;block-size:42px;background:var(--green);color:var(--white);border-radius:12px;display:grid;place-items:center;box-shadow:var(--shadow)}
+    .logo svg{inline-size:26px;block-size:26px}
+    nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+    nav a{font-weight:600}
+    .cta-btn{background:var(--green);color:var(--white);padding:10px 16px;border-radius:12px;display:inline-flex;align-items:center;gap:8px;box-shadow:var(--shadow)}
+    .cta-btn:hover{background:var(--green-2)}
+
+    /* Hero */
+    .hero{padding:64px 0 36px}
+    .hero-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
+    .badge{display:inline-flex;gap:8px;align-items:center;background:var(--white);border:1px solid #e8e3d6;padding:6px 12px;border-radius:999px;color:var(--green);font-weight:700}
+    h1{font-size:clamp(28px, 4vw, 44px);line-height:1.15;margin:14px 0 10px}
+    .lead{font-size:18px;color:var(--muted);margin:0 0 18px}
+    .hero-cards{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 20px}
+    .chip{background:var(--white);border:1px solid #e8e3d6;padding:8px 12px;border-radius:999px;font-weight:600}
+    .hero-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .hero-cta .ghost{background:transparent;border:2px solid var(--green);color:var(--green)}
+    .hero figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid #e8e3d6}
+    .hero figure .ph{aspect-ratio:4/3;background:linear-gradient(135deg,#fff, #eef3ef 60%, #ddebe4)}
+    .trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .trust .tag{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #e8e3d6;padding:6px 10px;border-radius:10px;color:#355;}
+
+    /* Sections */
+    section{padding:54px 0}
+    .section-title{font-size:28px;margin:0 0 16px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--white);border-radius:var(--radius);padding:18px;border:1px solid #efe9da;box-shadow:var(--shadow)}
+    .card h3{margin:8px 0 6px}
+    .icon{inline-size:36px;block-size:36px;border-radius:10px;background:var(--green);display:grid;place-items:center;color:#fff}
+    .icon svg{inline-size:22px;block-size:22px}
+    .muted{color:var(--muted)}
+
+    .services .item{display:flex;gap:14px}
+    .services{background:linear-gradient(180deg,#ffffff, #eef4ef)}
+
+    .process{background:linear-gradient(180deg,#ffffff, #f2efe6)}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .step{background:var(--white);border-radius:16px;padding:16px;border:1px solid #efe9da;box-shadow:var(--shadow)}
+    .step .num{display:inline-grid;place-items:center;inline-size:28px;block-size:28px;border-radius:50%;background:var(--green);color:#fff;font-size:14px;margin-bottom:10px}
+
+    .ba{background:#fff;border-radius:16px;padding:18px;border:1px solid #efe9da;box-shadow:var(--shadow)}
+    .ba-wrap{position:relative;border-radius:12px;overflow:hidden}
+    .ba-wrap img{display:block;width:100%;height:auto}
+    .ba-wrap .after{position:absolute;inset:0;clip-path:inset(0 0 0 50%)}
+    .ba-ctrl{display:flex;align-items:center;gap:10px;margin-top:10px}
+    .ba-ctrl input[type="range"]{width:100%}
+
+    .callout{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:center}
+    .call-card{padding:22px;border:2px dashed var(--green);border-radius:16px;background:#ffffff}
+
+    .faq details{background:#fff;border:1px solid #efe9da;border-radius:12px;padding:14px;margin:10px 0}
+    .faq summary{cursor:pointer;font-weight:700}
+
+    footer{padding:30px 0 90px;color:var(--muted)}
+
+    /* Mobile bottom CTA bar */
+    .mobile-cta{display:none}
+    @media (max-width: 900px){
+      .hero-wrap, .callout{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      .steps{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width: 600px){
+      .steps{grid-template-columns:1fr}
+      .mobile-cta{position:fixed;inset:auto 0 0 0;display:flex;z-index:60;background:var(--green);color:#fff}
+      .mobile-cta a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 10px;color:#fff;font-weight:700}
+      .mobile-cta a.line{background:var(--green-2)}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true" title="森呼吸清潔">
+          <!-- House + Leaf icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10.5V21h14V10.5"/><path d="M12 17c3-2.5 3.5-5.5 3-7-2 0-4 .5-6 3-1.2 1.6-1.2 3.3 0 4 1 .5 2 .4 3 0z"/></svg>
+        </div>
+        <strong>森呼吸清潔</strong>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#services">服務</a></li>
+          <li><a href="#ba">前後對比</a></li>
+          <li><a href="#process">流程</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a class="cta-btn" href="tel:0422250826" aria-label="撥打電話 04-22250826">
+            <!-- phone icon -->
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.09 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.31 1.77.57 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.14a2 2 0 0 1 2.11-.45c.84.26 1.71.45 2.61.57A2 2 0 0 1 22 16.92z"/></svg>
+            04-22250826</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-wrap">
+        <div>
+          <span class="badge" aria-label="台中在地｜08:00–20:00">台中在地 · 08:00–20:00</span>
+          <h1>回家就能深呼吸</h1>
+          <p class="lead">居家/辦公室定期清潔、裝潢後細清、沙發床墊地毯深層洗、廚房油垢與浴廁除垢。安全環保用品 · 準時到場 · 完工照片回傳。</p>
+          <div class="hero-cards">
+            <span class="chip">環保用品</span>
+            <span class="chip">價格透明</span>
+            <span class="chip">服務保證</span>
+            <span class="chip">台中服務</span>
+          </div>
+          <div class="hero-cta">
+            <a class="cta-btn" href="tel:0422250826">立即來電預約</a>
+            <a class="cta-btn ghost" href="#contact">LINE 線上估價</a>
+          </div>
+          <div class="trust">
+            <span class="tag">準時到場</span>
+            <span class="tag">價格透明</span>
+            <span class="tag">完工照片回傳</span>
+          </div>
+        </div>
+        <figure>
+          <!-- 佔位圖：完成後可替換為實拍 Before/After 封面照 -->
+          <div class="ph" role="img" aria-label="明亮極簡客廳，乾淨整潔的示意圖"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section-title">我們清什麼？</h2>
+        <div class="grid-3">
+          <div class="card item">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21v-8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v8"/><path d="M9 11V7a3 3 0 1 1 6 0v4"/></svg>
+            </div>
+            <div>
+              <h3>居家定期/鐘點</h3>
+              <p class="muted">地板、浴廁、廚房、窗戶與整理收納。彈性時數。</p>
+            </div>
+          </div>
+
+          <div class="card item">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 8h10M7 12h7"/></svg>
+            </div>
+            <div>
+              <h3>辦公室/商業空間</h3>
+              <p class="muted">公共區維護、桌面與地毯保養、垃圾處理。</p>
+            </div>
+          </div>
+
+          <div class="card item">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v6H3z"/><path d="M7 9v12m10-12v12"/></svg>
+            </div>
+            <div>
+              <h3>裝潢後細清</h3>
+              <p class="muted">粉塵清除、櫃體死角、玻璃/地板細部，入住前全套。</p>
+            </div>
+          </div>
+
+          <div class="card item">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3"/></svg>
+            </div>
+            <div>
+              <h3>沙發/床墊/地毯深洗</h3>
+              <p class="muted">除螨、抽洗、異味處理；依材質選工法。</p>
+            </div>
+          </div>
+
+          <div class="card item">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18"/><path d="M12 3v18"/></svg>
+            </div>
+            <div>
+              <h3>廚房重油垢</h3>
+              <p class="muted">油煙機、瓦斯爐、磁磚縫、櫥櫃門板。</p>
+            </div>
+          </div>
+
+          <div class="card item">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M12 2v20"/></svg>
+            </div>
+            <div>
+              <h3>浴廁水垢/黴斑</h3>
+              <p class="muted">玻璃、龍頭五金亮面還原，縫隙除垢。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ba">
+      <div class="container">
+        <h2 class="section-title">真實 Before / After</h2>
+        <div class="ba">
+          <div class="ba-wrap" id="ba1">
+            <!-- 用你的兩張前後對比照替換 src -->
+            <img src="https://picsum.photos/1120/630?blur=2" alt="清潔前" />
+            <img class="after" src="https://picsum.photos/1120/630?random=2" alt="清潔後" />
+          </div>
+          <div class="ba-ctrl">
+            <span class="muted">清潔前</span>
+            <input type="range" min="0" max="100" value="50" aria-label="拖曳比較前後比例" data-target="#ba1">
+            <span class="muted">清潔後</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="process">
+      <div class="container">
+        <h2 class="section-title">我們怎麼做（4 步驟）</h2>
+        <div class="steps">
+          <div class="step"><span class="num">1</span><strong>線上快估</strong><p class="muted">區域/坪數/需求/時段 → 當日回覆。</p></div>
+          <div class="step"><span class="num">2</span><strong>到府服務</strong><p class="muted">制服+鞋套；使用安全環保清潔用品。</p></div>
+          <div class="step"><span class="num">3</span><strong>完工驗收</strong><p class="muted">現場檢查與照片回傳，必要處加強。</p></div>
+          <div class="step"><span class="num">4</span><strong>後續關懷</strong><p class="muted">保養建議與下次排程提醒。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="callout">
+      <div class="container callout">
+        <div class="call-card">
+          <h2 class="section-title" style="margin-top:0">立即預約/詢價</h2>
+          <p style="margin-top:0" class="muted">營業時間：每日 08:00–20:00｜服務區域：台中市（鄰近區域可議）</p>
+          <p><strong>電話：</strong><a href="tel:0422250826">04-22250826</a></p>
+          <p><strong>LINE：</strong><a href="#">加入官方帳號</a> 後輸入「<em>區域＋坪數＋需求＋時段</em>」。</p>
+          <p style="font-size:14px;color:var(--muted)">* 若不方便接聽，我們會以簡訊/LINE 回覆。</p>
+        </div>
+        <form class="card" method="post" action="#" onsubmit="alert('已送出！我們會儘快回覆。');return false;" aria-label="線上估價表單">
+          <h3 style="margin:0 0 12px">線上估價表單</h3>
+          <label>姓名
+            <input required name="name" placeholder="王小明" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e1dcca;margin-top:6px" />
+          </label>
+          <div style="height:10px"></div>
+          <label>聯絡電話
+            <input required name="phone" inputmode="tel" placeholder="0912-345-678" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e1dcca;margin-top:6px" />
+          </label>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0">
+            <label>區域
+              <input required name="area" placeholder="西屯/北屯…" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e1dcca;margin-top:6px" />
+            </label>
+            <label>坪數/房型
+              <input required name="size" placeholder="30 坪 / 3 房 2 廳" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e1dcca;margin-top:6px" />
+            </label>
+          </div>
+          <label>需求類型
+            <select name="type" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e1dcca;margin-top:6px">
+              <option>居家定期/鐘點</option>
+              <option>辦公室/商業空間</option>
+              <option>裝潢後細清</option>
+              <option>沙發/床墊/地毯深洗</option>
+              <option>廚房油垢/浴廁除垢</option>
+              <option>其他/客製</option>
+            </select>
+          </label>
+          <div style="height:10px"></div>
+          <label>期望時段
+            <input name="time" placeholder="例如：本週五下午 / 週末上午" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e1dcca;margin-top:6px" />
+          </label>
+          <div style="height:10px"></div>
+          <label>補充說明
+            <textarea name="note" rows="4" placeholder="是否有寵物/重點清潔區、車位與進出動線等" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e1dcca;margin-top:6px"></textarea>
+          </label>
+          <div style="height:12px"></div>
+          <button class="cta-btn" type="submit" style="width:max-content">送出表單</button>
+          <p class="muted" style="font-size:12px;margin:10px 0 0">送出即表示你同意我們在營業時間內以電話/訊息聯繫。</p>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <div class="container">
+        <h2 class="section-title">常見問題（FAQ）</h2>
+        <details>
+          <summary>可以只預約廚房或浴室單一區域清潔嗎？</summary>
+          <p>可以，我們提供單區域加強與計時制清潔，依實際狀況報價。</p>
+        </details>
+        <details>
+          <summary>是否自備清潔用品與工具？</summary>
+          <p>我們全程自備安全環保清潔用品與工具。若有特殊材質，會先以小面積測試。</p>
+        </details>
+        <details>
+          <summary>如何計價？有到府估價嗎？</summary>
+          <p>一般依坪數/工時/難度綜合評估，先線上初估，到府後若遇特殊情況會與你確認。</p>
+        </details>
+        <details>
+          <summary>清潔當天需要在場嗎？</summary>
+          <p>建議首次服務在場確認需求與注意事項；後續可委託管理員或家人代為進出。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>森呼吸清潔</strong>｜每日 08:00–20:00｜台中市</p>
+      <p>電話：<a href="tel:0422250826">04-22250826</a> ｜ 臉書/IG 搜尋：森呼吸清潔</p>
+      <p style="font-size:12px">© <span id="y"></span> Sen Huxi Cleaning. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky CTA -->
+  <div class="mobile-cta" role="navigation" aria-label="行動版快速操作列">
+    <a href="tel:0422250826" aria-label="撥打電話"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.09 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.31 1.77.57 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.14a2 2 0 0 1 2.11-.45c.84.26 1.71.45 2.61.57A2 2 0 0 1 22 16.92z"/></svg> 來電</a>
+    <a class="line" href="#contact" aria-label="LINE 線上估價"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3 1.5-4A4 4 0 0 1 3 15V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg> LINE</a>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CleaningService",
+    "name": "森呼吸清潔",
+    "brand": "森呼吸清潔",
+    "areaServed": {"@type":"City","name":"Taichung City"},
+    "telephone": "+886-4-22250826",
+    "url": "https://example.com/",
+    "image": "https://example.com/logo.png",
+    "slogan": "回家就能深呼吸",
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "08:00",
+      "closes": "20:00"
+    }],
+    "priceRange": "$$",
+    "description": "台中居家/辦公室清潔、裝潢後細清、沙發床墊地毯深層洗、廚房油垢與浴廁除垢。安全環保用品、準時到場、完工照片回傳。"
+  }
+  </script>
+
+  <script>
+    // Before/After slider logic
+    const range = document.querySelector('.ba-ctrl input[type="range"]');
+    const targetSel = range.getAttribute('data-target');
+    const after = document.querySelector(targetSel+ ' .after');
+    const apply = (val)=>{ after.style.clipPath = `inset(0 0 0 ${val}%)`; };
+    range.addEventListener('input', (e)=> apply(100 - e.target.value));
+    apply(50);
+    // 年份
+    document.getElementById('y').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
